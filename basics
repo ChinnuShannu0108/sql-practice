@@ -1,1 +1,13 @@
+use project;
+show table_name;
 
+CREATE TABLE time_name(
+Sno INT PRIMARY KEY AUTO_INCREMENT,
+day VARCHAR(20),
+subject VARCHAR(30),
+period INT,
+room_no VARCHAR(10),
+start time,
+end time,
+branch VARCHAR(10)
+);
